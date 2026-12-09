@@ -1,148 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The Zoée Journal — a thoughtful weekly edit of ideas, culture, work and life.">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Zoée Journal — a considered weekly edit of the stories shaping our world.">
 <meta name="robots" content="noindex, nofollow">
-<title>The Zoée Journal — Issue 01</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>The Zoée Journal — Issue 02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f5f1e9;--ink:#24251f;--muted:#77766d;--rust:#a45137;--olive:#777b5c;--line:#d9d2c6;--sand:#e8e0d3}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}a:hover{color:var(--rust)}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
-.topline{border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:13px 0;display:flex;justify-content:space-between}
+.topline{border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:13px 0;display:flex;justify-content:space-between;gap:10px}
 .masthead{text-align:center;padding:34px 0 25px;border-bottom:1px solid var(--ink)}.eyebrow,.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rust)}h1{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(42px,7vw,82px);letter-spacing:-.055em;line-height:1;margin:12px 0 8px}.tagline{font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:var(--muted)}
 nav{display:flex;justify-content:center;gap:clamp(15px,3vw,38px);padding:17px 0;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.13em;text-transform:uppercase;flex-wrap:wrap}
 .issuebar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:22px 0 16px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.issuebar strong{color:var(--rust);font-weight:600}
 .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:34px;align-items:center;padding:14px 0 55px}.hero img{width:100%;height:510px;object-fit:cover;display:block;filter:saturate(.78)}.hero-copy{padding:25px 7% 25px 2%}h2,h3{font-family:'Playfair Display',serif;font-weight:400}h2{font-size:clamp(34px,4.5vw,58px);line-height:1.08;letter-spacing:-.035em;margin:16px 0}.dek{font-family:'Playfair Display',serif;font-size:19px;line-height:1.55;color:#5d5b52}.byline{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:26px}
 .rule-title{display:flex;align-items:center;gap:18px;margin:15px 0 25px}.rule-title h2{font-size:29px;margin:0;white-space:nowrap}.rule-title:after{content:"";height:1px;background:var(--ink);width:100%}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:60px}.story img{width:100%;height:235px;object-fit:cover;display:block;filter:saturate(.78)}.story .kicker{margin-top:18px}.story h3{font-size:25px;line-height:1.17;margin:9px 0}.story p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}.story .source{display:block;margin-top:12px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--rust)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:60px}.story img{width:100%;height:225px;object-fit:cover;display:block;filter:saturate(.78)}.story .kicker{margin-top:18px}.story h3{font-size:25px;line-height:1.17;margin:9px 0}.story p{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 12px}.meta{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:12px 0}.read{display:inline-block;border-bottom:1px solid var(--rust);padding-bottom:4px;color:var(--rust);font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-top:8px}
+.feature{max-width:850px;margin:0 auto 65px;border-top:1px solid var(--ink);padding-top:25px;scroll-margin-top:20px}.feature h2{font-size:clamp(30px,4vw,46px);margin:12px 0}.feature .intro{font:20px/1.6 'Playfair Display',serif;color:#5d5b52}.feature p,.feature li{font-size:14px;line-height:1.9;color:#55544c}.feature h3{font-size:25px;margin:25px 0 8px}.facts{background:var(--sand);padding:20px 24px;margin:22px 0}.facts ul{padding-left:18px;margin:8px 0}.sourcebox{border-top:1px solid var(--line);margin-top:24px;padding-top:18px;font-size:12px;line-height:1.8;color:var(--muted)}.sourcebox a{color:var(--rust);text-decoration:underline;text-underline-offset:3px}.back{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--rust)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:50px;background:var(--sand);padding:42px;margin:10px 0 60px}.split h2{font-size:38px}.note{font-size:13px;line-height:1.8;color:#5d5b52}.rec{border-top:1px solid var(--ink);padding-top:18px}.rec h3{font-size:29px;margin:8px 0}.rec p{font-size:13px;line-height:1.7;color:var(--muted)}.recommendations{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:65px}.quote{font-family:'Playfair Display',serif;font-size:28px;line-height:1.35}.quote small{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--rust);margin-top:22px}
-.article{max-width:790px;margin:0 auto 60px}.article h3{font-size:32px;line-height:1.15;margin:10px 0}.article p{font-size:14px;line-height:1.9;color:#55544c}.article .lead{font-family:'Playfair Display',serif;font-size:21px;line-height:1.6;color:#55544c}.article .source{font-size:11px;line-height:1.7;color:var(--rust)}.pullquote{border-left:2px solid var(--rust);padding:8px 0 8px 22px;margin:28px 0;font:italic 24px/1.45 'Playfair Display',serif}
-.footer{border-top:1px solid var(--ink);padding:30px 0 42px;text-align:center}.footer .brand{font:34px 'Playfair Display',serif}.footer p{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.subscribe{display:inline-block;margin-top:12px;border:1px solid var(--ink);padding:12px 20px;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.editorial-note{max-width:850px;margin:0 auto 55px;background:#eee8dc;padding:25px 30px;font-size:12px;line-height:1.8;color:#5d5b52}.archive{border-top:1px solid var(--line);padding:20px 0;margin-bottom:30px;font-size:11px;color:var(--muted)}.archive a{color:var(--rust);text-decoration:underline}
+.footer{border-top:1px solid var(--ink);padding:30px 0 42px;text-align:center}.footer .brand{font:34px 'Playfair Display',serif}.footer p{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
 @media(max-width:760px){.wrap{width:min(100% - 30px,600px)}.topline{font-size:8px}.hero{grid-template-columns:1fr;gap:10px;padding-bottom:40px}.hero img{height:350px}.hero-copy{padding:10px 0}.grid{grid-template-columns:1fr 1fr;gap:22px}.story img{height:180px}.split{grid-template-columns:1fr;padding:28px;gap:18px}.recommendations{grid-template-columns:1fr}.issuebar{font-size:8px}}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.story img{height:230px}nav{gap:13px;font-size:9px}.rule-title h2{font-size:24px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <div class="topline"><span>Independent weekly journal</span><span>Issue No. 01 · Monday edition</span></div>
-  <header class="masthead">
-    <div class="eyebrow">A considered view of the week</div>
-    <h1>The Zoée Journal</h1>
-    <div class="tagline">Curiosity, culture &amp; the art of becoming.</div>
-  </header>
-  <nav aria-label="Main navigation">
-    <a href="#world">The world</a><a href="#work">Work &amp; ideas</a><a href="#culture">Culture</a><a href="#the-edit">The edit</a><a href="#notes">A note to self</a>
-  </nav>
-  <div class="issuebar"><span><strong>Issue 01</strong> / The beginning</span><span>November 23, 2026</span></div>
-  <main>
-    <section class="hero">
-      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85" alt="Sunlit creative workspace">
-      <div class="hero-copy">
-        <div class="kicker">Editor's letter · 01</div>
-        <h2>A little more intention. A little less noise.</h2>
-        <p class="dek">A  pause to understand what's happening, notice what's changing, and make room for the things worth paying attention to.</p>
-        <div class="byline">The Zoée Journal · 6 minute read</div>
-      </div>
-    </section>
-
-    <section id="world">
-      <div class="rule-title"><h2>The world, in perspective</h2></div>
-      <div class="grid">
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=85" alt="Government building">
-          <div class="kicker">Ecuador · Environment</div><h3>El Niño: the numbers behind Ecuador's rainy season</h3>
-          <p>By November 23, Ecuador's National Secretariat for Risk Management had recorded 1,883 rain-related adverse events since August 29. The events affected 24 provinces, 173 cantons and 580 parishes, with 110,855 people impacted. Flooding accounted for nearly three in five reported events. The figures make this more than a weather story: they point to pressure on homes, roads, local services and livelihoods.</p>
-          <a class="source" href="https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/11/SitRep-No-103-Lluvias-29082026-al-23112026-10h.pdf" target="_blank" rel="noopener">Source · National Risk Management Secretariat, Nov 23 ↗</a>
-        </article>
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85" alt="Earth at night">
-          <div class="kicker">What it means</div><h3>Climate risk is also economic risk</h3>
-          <p>When floods interrupt transport, damage homes or affect agricultural areas, the consequences move through the economy. Businesses face delays, families absorb repair costs, and public budgets must fund response and reconstruction. Thinking about climate resilience therefore belongs in conversations about productivity, insurance, infrastructure and public finance — not only environmental policy.</p>
-          <p><em>The Journal's perspective:</em> the most useful question is not simply how much rain falls, but how prepared communities are for what follows.</p>
-        </article>
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" alt="Modern office">
-          <div class="kicker">For this week</div><h3>Local forecast: take the warnings seriously</h3>
-          <p>INAMHI's forecast for the night of November 23 into November 24 identifies areas of strong rainfall across parts of the Coast, including Guayas, Los Ríos and Manabí, as well as areas of the Sierra. Forecasts can change, so check the latest official bulletin before travelling and follow local emergency guidance.</p>
-          <a class="source" href="https://www.elcomercio.com/actualidad/ecuador/estos-son-los-cantones-con-mayor-intensidad-de-lluvias-para-este-lunes-23-y-martes-24-de-noviembre/" target="_blank" rel="noopener">Coverage · El Comercio, Nov 23 ↗</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="work">
-      <div class="rule-title"><h2>Work, data &amp; ideas</h2></div>
-      <div class="grid">
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85" alt="Data analytics on screens">
-          <div class="kicker">Data &amp; decision-making</div><h3>A dashboard is not the answer. It's the beginning.</h3>
-          <p>A dashboard can show what happened. Analysis begins when someone asks why it happened, what might happen next and which decision the evidence supports. A useful analyst makes assumptions visible, checks whether a metric actually represents the thing it claims to measure, and explains uncertainty in plain language. The deliverable is not the chart; it is a better-informed decision.</p>
-        </article>
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Team collaborating">
-          <div class="kicker">Leadership</div><h3>Clarity is a form of respect</h3>
-          <p>People do better work when they understand the outcome, the reason behind it and the boundaries they can make decisions within. A practical leadership habit: when delegating, explain the purpose, define what “done” looks like, agree on a check-in point and leave room for the person to choose the route. Autonomy works best when expectations are clear.</p>
-        </article>
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85" alt="University campus">
-          <div class="kicker">Higher education</div><h3>The degree is a foundation, not the finish line</h3>
-          <p>As work changes, the value of higher education increasingly depends on how well it connects concepts with practice. Projects, research literacy, communication and the ability to keep learning matter alongside formal credentials. For students and institutions alike, the question is how to build knowledge that remains useful after the course ends.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="culture">
-      <div class="rule-title"><h2>Culture, lately</h2></div>
-      <div class="grid">
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=85" alt="Singer performing on stage">
-          <div class="kicker">Music radar</div><h3>Ryan Castro's November run</h3>
-          <p>Among the Latin releases listed this month are Ryan Castro's “MALADIE” and “HAGALO (Remix),” both appearing in November's release calendar. If your rotation leans toward urbano, these are two fresh additions to sample — then decide which one earns a repeat listen.</p>
-          <a class="source" href="https://partyppl.eu/radar/latin" target="_blank" rel="noopener">Release radar · PartyPPL ↗</a>
-        </article>
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Fashion street style">
-          <div class="kicker">The style file</div><h3>Build a point of view, not a costume</h3>
-          <p>Trends are most useful as a source of ideas. Notice the proportions, textures and colours you keep returning to, then adapt one new element at a time. A wardrobe with a clear point of view often feels more current than one built by chasing every micro-trend.</p>
-        </article>
-        <article class="story">
-          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=85" alt="Cinema seats">
-          <div class="kicker">On screen</div><h3>For a romantic-comedy evening: Definitely, Maybe</h3>
-          <p>A warm, clever romantic comedy with a framing story that gives the romance a little mystery. It is a good pick when you want chemistry, humour and a satisfying emotional arc without a heavy evening. A comfort rewatch rather than a brand-new release — sometimes that is exactly the point.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="the-edit" class="split">
-      <div><div class="kicker">The weekly edit</div><h2>Small things that stay with you.</h2><p class="note">A song for the commute. A conversation for the walk. A film for a quiet evening. A good idea to carry into Monday.</p></div>
-      <div>
-        <div class="rec"><div class="kicker">Listen · A three-song mini edit</div><h3>For a late-evening reset</h3><p>Try a short sequence: Frank Ocean — “Pink + White”; Mac Miller — “Good News”; The Weeknd — “Out of Time”. A soft landing between a busy day and a quieter night.</p></div>
-        <div class="rec" style="margin-top:25px"><div class="kicker">Watch · This week's pick</div><h3>Definitely, Maybe</h3><p>A charming, gently nostalgic story about love, timing and the versions of ourselves we become. Put it on when you want something warm and easy to settle into.</p></div>
-      </div>
-    </section>
-
-    <section id="notes">
-      <div class="rule-title"><h2>A note to self</h2></div>
-      <div class="recommendations">
-        <div class="rec"><div class="kicker">A thought for the week</div><p class="quote">“Pay attention to what you pay attention to.”<small>A weekly reminder</small></p></div>
-        <div class="rec"><div class="kicker">The reflection</div><h3>What deserves your energy?</h3><p>Not everything that asks for your attention deserves it. This week, notice what leaves you clearer, more capable and more alive — and make a little more room for that. You do not need to change everything at once. Choose one thing to do with more intention.</p></div>
-      </div>
-    </section>
-
-    <section class="article">
-      <div class="kicker">Editor's note · About this edition</div>
-      <h3>Read with curiosity. Keep your standards.</h3>
-      <p>This inaugural issue combines a sourced current-affairs briefing with original editorial commentary and evergreen culture recommendations. News facts are linked to their sources; analysis and recommendations are the Journal's own. Streaming availability and local release dates can vary by country.</p>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="brand">The Zoée Journal</div>
-    <p>Read thoughtfully. Live curiously.</p>
-    <a class="subscribe" href="mailto:hello@example.com?subject=The%20Zo%C3%A9e%20Journal">A note to the editor</a>
-  </footer>
-</div>
-</body>
-</html>
+</style></head><body><div class="wrap">
+<div class="topline"><span>Independent weekly journal</span><span>Issue No. 02 · The essential edit</span></div>
+<header class="masthead"><div class="eyebrow">A considered view of the week</div><h1>The Zoée Journal</h1><div class="tagline">Curiosity, culture &amp; the art of becoming.</div></header>
+<nav aria-label="Main navigation"><a href="#world">The world</a><a href="#work">Work &amp; ideas</a><a href="#culture">Culture</a><a href="#the-edit">The edit</a><a href="#notes">A note to self</a></nav>
+<div class="issuebar"><span><strong>Issue 02</strong> / The essential edit</span><span>December 09, 2026</span></div>
+<main>
+<section class="hero"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85" alt="Quiet, light-filled modern workspace"><div class="hero-copy"><div class="kicker">Editor's letter · 02</div><h2>Less noise. More signal.</h2><p class="dek">A sharper weekly briefing: the developments with real consequences, the evidence behind them, and the context that makes them matter.</p><div class="byline">The Zoée Journal · 7 minute read</div></div></section>
+<section id="world"><div class="rule-title"><h2>The week's biggest stories</h2></div>
+<div class="grid">
+<article class="story"><img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=85" alt="Institutional building"><div class="kicker">Ecuador · Trade &amp; economy</div><h3>Ecuador's trade surplus is shrinking — despite export growth</h3><div class="meta">BCE · 18 NOV 2026 · 5 MIN READ</div><p>Exports rose 11% year-on-year in the first nine months of 2026, but imports grew 20%. The result: Ecuador's trade surplus fell 29% compared with the same period last year. The detail matters for the country's external position and its export sectors.</p><a class="read" href="#ecuador-trade">Read the story ↗</a></article>
+<article class="story"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85" alt="Earth viewed from space"><div class="kicker">Global economy</div><h3>Global growth holds up — but the safety margins are thinning</h3><div class="meta">OECD · 04 DEC 2026 · 6 MIN READ</div><p>The OECD expects global growth of 3.2% in 2026, supported partly by AI investment. But higher energy costs, inflation and debt pressures leave governments and households with less room to absorb another shock.</p><a class="read" href="#global-outlook">Read the story ↗</a></article>
+<article class="story"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" alt="Semiconductor circuit board"><div class="kicker">Technology · AI economy</div><h3>The AI boom is now a macroeconomic story</h3><div class="meta">OECD · 04 DEC 2026 · 5 MIN READ</div><p>AI-related investment and trade are helping support global activity. At the same time, the OECD flags financial risks if expected returns fail to materialise. The question is shifting from what AI can do to how its costs, gains and risks are distributed.</p><a class="read" href="#ai-economy">Read the story ↗</a></article>
+</div></section>
+<section id="ecuador-trade" class="feature"><a class="back" href="#world">← Back to the issue</a><div class="kicker">Ecuador · Official data · 18 November 2026</div><h2>Ecuador's trade surplus is shrinking — despite export growth</h2><p class="intro">Ecuador sold more abroad in the first nine months of 2026, but the value of imports grew faster. The Central Bank reports a trade surplus of USD 3.308 billion, 29% lower than in the same period of 2025.</p>
+<div class="facts"><div class="kicker">The key figures · January–September 2026</div><ul><li><strong>Exports:</strong> USD 30.447 billion, up 11% year-on-year.</li><li><strong>Imports:</strong> USD 27.139 billion, up 20% year-on-year.</li><li><strong>Trade surplus:</strong> USD 3.308 billion, down 29%.</li><li><strong>Leading non-oil exports:</strong> shrimp (USD 7.433bn), mining products (USD 3.844bn), and bananas/plantains (USD 3.481bn).</li><li><strong>Notable decline:</strong> cocoa and processed cocoa exports fell 39% in value.</li></ul></div>
+<h3>What happened?</h3><p>The Central Bank's figures show that both sides of Ecuador's trade account expanded, but imports advanced more quickly. Imports of petroleum products rose 43%, while non-oil imports increased 13%. On the export side, non-oil exports rose 7%; shrimp remained the leading export product, while mining products recorded strong growth.</p>
+<h3>Why it matters</h3><p>A trade surplus means export receipts exceed import payments over the measured period. A smaller surplus is not automatically a crisis: imports can include machinery, raw materials and fuel that support production. But the composition and pace matter. Faster import growth can narrow the external cushion, while the performance of individual export sectors reveals where Ecuador is gaining or losing momentum.</p>
+<h3>What to watch next</h3><p>Look at whether export growth broadens beyond a few major products, how petroleum imports evolve, and whether the next quarterly releases confirm the same pattern. The figures cover January–September 2026; they should not be read as a full-year result.</p>
+<div class="sourcebox"><strong>Primary source:</strong> <a href="https://www.bce.fin.ec/ecuador-registro-un-superavit-comercial-de-usd-3-308-millones-entre-enero-y-septiembre-de-2026/" target="_blank" rel="noopener">Banco Central del Ecuador — trade balance, 18 November 2026 ↗</a><br><strong>Supporting data:</strong> <a href="https://contenido.bce.fin.ec/documentos/Estadisticas/SectorExterno/BalanzaPagos/balanzaComercial/ebc202611.html" target="_blank" rel="noopener">BCE, Trade Balance by Products, September 2026 ↗</a></div></section>
+<section id="global-outlook" class="feature"><a class="back" href="#world">← Back to the issue</a><div class="kicker">Global economy · OECD · 04 December 2026</div><h2>Global growth holds up — but the safety margins are thinning</h2><p class="intro">The OECD's December outlook describes an economy that has absorbed a major energy shock better than expected. But that resilience has come with higher prices and diminishing buffers.</p>
+<div class="facts"><div class="kicker">The outlook at a glance</div><ul><li>Global GDP growth projected at <strong>3.2% in 2026</strong>.</li><li>Growth projected at <strong>3.3% in 2027 and 2028</strong>.</li><li>G20 consumer-price inflation projected at <strong>3.9% in 2026</strong>, easing to 3.7% in 2027.</li><li>AI-related investment and trade are identified as important supports to activity.</li></ul></div>
+<h3>What happened?</h3><p>In its Economic Outlook released on 4 December, the OECD revised its global growth projection upward compared with its earlier outlook. It says alternative energy supplies, firms adapting, inventory drawdowns and fiscal support helped cushion the energy shock. However, higher energy prices have raised inflation and borrowing costs.</p>
+<h3>Why it matters</h3><p>Growth figures alone can make the outlook look comfortable. The OECD's warning is about resilience: households have less purchasing power when energy and food cost more, companies face higher operating costs, and governments have less fiscal room when debt service is expensive. An economy can keep growing while becoming more vulnerable to the next disruption.</p>
+<h3>What to watch next</h3><p>Energy supply and prices, inflation expectations, borrowing costs, and whether AI investment translates into productivity gains beyond a relatively narrow set of firms and industries. These are projections, not guarantees; the OECD notes that a renewed escalation in the Middle East could worsen the outlook.</p>
+<div class="sourcebox"><strong>Primary source:</strong> <a href="https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html" target="_blank" rel="noopener">OECD — Economic Outlook press release, 4 December 2026 ↗</a><br><strong>Full report:</strong> <a href="https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en.html" target="_blank" rel="noopener">OECD Economic Outlook, Volume 2026 Issue 2 ↗</a></div></section>
+<section id="ai-economy" class="feature"><a class="back" href="#world">← Back to the issue</a><div class="kicker">Technology &amp; markets · OECD · 04 December 2026</div><h2>The AI boom is now a macroeconomic story</h2><p class="intro">Artificial intelligence is no longer only a technology-sector story. Investment in AI infrastructure, production and supply chains is influencing global growth — while creating new financial questions.</p>
+<h3>What the evidence says</h3><p>The OECD's December 2026 outlook identifies strong AI-related investment, production and trade as a support to global activity. It also warns that financial risks could rise if expected future returns on AI investment do not materialise. The report points to growing debt issuance and complex financing arrangements as channels through which a market correction could spread.</p>
+<h3>Why it matters</h3><p>When a technology attracts large amounts of capital, the benefits and risks extend beyond the companies building it. Investors, lenders, workers, governments and businesses adopting the technology can all be affected. The important distinction is between investment momentum and proven productivity: spending more on AI does not, by itself, prove that the economy is becoming more productive.</p>
+<h3>What to watch</h3><p>Evidence of measurable productivity gains, how widely those gains spread across industries, the financing behind infrastructure expansion, and whether revenues eventually justify the scale of investment. This is an analytical reading of the OECD's assessment, not a prediction of an imminent market crash.</p>
+<div class="sourcebox"><strong>Primary source:</strong> <a href="https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html" target="_blank" rel="noopener">OECD — Economic Outlook, 4 December 2026 ↗</a></div></section>
+<section id="work"><div class="rule-title"><h2>Work, data &amp; ideas</h2></div><div class="grid">
+<article class="story"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85" alt="Data visualisation on a screen"><div class="kicker">Data literacy</div><h3>Learn to separate a signal from a story</h3><div class="meta">The Journal's perspective · 4 min read</div><p>A good analyst does not stop at a striking number. Ask what is being measured, what the comparison period is, what is missing, and whether the data supports the conclusion. A percentage without a denominator or a trend without context can tell a misleading story.</p></article>
+<article class="story"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Colleagues working together"><div class="kicker">Leadership</div><h3>Make delegation measurable, not controlling</h3><div class="meta">The Journal's perspective · 3 min read</div><p>Agree on the outcome, the deadline, the decision boundaries and the moment to check in. Then let the person choose the method. Clear expectations make autonomy possible; constant supervision usually makes it harder.</p></article>
+<article class="story"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85" alt="University campus"><div class="kicker">Higher education</div><h3>The skill after the skill</h3><div class="meta">The Journal's perspective · 3 min read</div><p>Technical knowledge matters, but so does the ability to explain evidence, work across disciplines and keep learning as tools change. The strongest education connects theory with real decisions and builds the judgement to know when a tool is useful — and when it is not.</p></article>
+</div></section>
+<section id="culture"><div class="rule-title"><h2>The culture edit</h2></div><div class="grid">
+<article class="story"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=85" alt="Live music performance"><div class="kicker">Music</div><h3>Listen with intention</h3><p>This week's listening prompt: build a three-track sequence that changes the mood of your commute — one track for energy, one for focus, one for the journey home. Let the playlist be small enough to remember.</p></article>
+<article class="story"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Street style fashion"><div class="kicker">Style</div><h3>Personal style is an editing exercise</h3><p>Before adding another trend, notice what you already reach for. Repeating a silhouette, colour palette or favourite accessory can create a stronger point of view than buying a new look every week.</p></article>
+<article class="story"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=85" alt="Cinema seats"><div class="kicker">On screen</div><h3>Definitely, Maybe</h3><p>A warm, clever romantic comedy built around memory, timing and the question of how well we know the people we love. This week's comfort-watch pick for a lighter evening.</p></article>
+</div></section>
+<section id="the-edit" class="split"><div><div class="kicker">The weekly edit</div><h2>Small things that stay with you.</h2><p class="note">A song for the commute. A conversation for the walk. A film for a quiet evening. A good idea to carry into Monday.</p></div><div><div class="rec"><div class="kicker">Listen · A mini edit</div><h3>Three songs, three moods</h3><p>Frank Ocean — “Pink + White” · Mac Miller — “Good News” · The Weeknd — “Out of Time”. A gentle reset for the end of the day.</p></div><div class="rec" style="margin-top:25px"><div class="kicker">Watch · This week's pick</div><h3>Definitely, Maybe</h3><p>A thoughtful, charming choice when you want romance, humour and a little nostalgia.</p></div></div></section>
+<section id="notes"><div class="rule-title"><h2>A note to self</h2></div><div class="recommendations"><div class="rec"><div class="kicker">A thought for the week</div><p class="quote">“Pay attention to what you pay attention to.”<small>A weekly reminder</small></p></div><div class="rec"><div class="kicker">The reflection</div><h3>Don't confuse volume with importance.</h3><p>The loudest story is not always the most consequential. This week, practise asking: what changed, who is affected, what evidence supports this, and what happens next?</p></div></div></section>
+<div class="editorial-note"><strong>Our editorial standard.</strong> We prioritise primary sources, official statistics and institutional research. Each news feature distinguishes reported facts from the Journal's analysis, gives the publication date and links directly to the original source. Projections are labelled as projections; developing stories are not presented as settled facts. If a claim cannot be verified, it does not make the issue.</div>
+<div class="archive">PREVIOUS ISSUE · <a href="issue-01.html">Issue 01 — The beginning ↗</a></div>
+</main><footer class="footer"><div class="brand">The Zoée Journal</div><p>Read thoughtfully. Live curiously.</p></footer>
+</div></body></html>
